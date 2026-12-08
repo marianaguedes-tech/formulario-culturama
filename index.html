@@ -40,6 +40,7 @@
              <fieldset>
                 <legend>Perfil</legend>
 
+            <!-- GÊNERO -->
                 <p>Gênero:</p>
                 <input type="radio" name="userGender" value="Feminino">
                 <label for="userGender">Feminino</label>
@@ -50,8 +51,24 @@
                 <input type="radio" name="userGender" value="NotInformed">
                 <label for="userGender">Prefiro não informar</label>
 
+                <br>
+                
+                  <!-- ESTADO CIVIL -->
+               <label for="maritalStatus"> Estado civil:</label>
+                <select name="maritalStatus" id="">
+                    <option value="NotInformed">Selecione...</option>
+                    <option value="solteiro(a)">Solteiro(a)</option>
+                    <option value="casado(a)">Casado(a)</option>
+                    <option value="divorciado(a)">Divorciado(a)</option>
+                    <option value="viúvo(a)">Viúvo(a)</option>
+                    
+
+                </select>
+
 
              </fieldset>
+
+           
 
 
             <button type="submit"> Enviar </button>
