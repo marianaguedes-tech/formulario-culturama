@@ -17,19 +17,19 @@
             <!-- DADOS PESSOAIS -->
             <fieldset>
                 <legend>DADOS PESSOAIS</legend>
-            <label for="userName">Nome Completo</label>
+            <label for="userName">Nome Completo:</label>
             <input type="text" name="userName" required>
             <br>
-            <label for="userAge">Idade</label>
+            <label for="userAge">Idade:</label>
             <input type="number" name="userAge" min="12" max="100" required>
             <br>
             <label for="birthDate">Data de Nascimento</label>
             <input type="date" name="birthDate">
             <br>
-            <label for="userEmail">Email</label>
+            <label for="userEmail">Email:</label>
             <input type="email" name="userEmail" placeholder="nome@email.com" required>
             <br>
-            <label for="userPhoneNumber">Telefone</label>
+            <label for="userPhoneNumber">Telefone:</label>
             <input type="tel" name="userPhoneNumber" pattern="[0-9]{11}" placeholder="00000000000">
             <br>
             <label for="userImage">Upload de foto</label>
@@ -38,18 +38,18 @@
            
             <!-- SESSAO PERFIL -->
              <fieldset>
-                <legend>Perfil</legend>
+                <legend>PERFIL</legend>
 
             <!-- GÊNERO -->
                 <p>Gênero:</p>
-                <input type="radio" name="userGender" value="Feminino">
-                <label for="userGender">Feminino</label>
+                <input type="radio" id="feminino" name="userGender" value="Feminino">
+                <label for="feminino">Feminino</label>
                 
-                <input type="radio" name="userGender" value="Masculino">
-                <label for="userGender">Masculino</label>
+                <input type="radio" id="masculino" name="userGender" value="Masculino">
+                <label for="masculino">Masculino</label>
 
-                <input type="radio" name="userGender" value="NotInformed">
-                <label for="userGender">Prefiro não informar</label>
+                <input type="radio" id="notInformed" name="userGender" value="NotInformed">
+                <label for="notInformed">Prefiro não informar</label>
 
                 <br>
 
@@ -66,7 +66,7 @@
                 <br>
 
                 <!-- CIDADE -->
-                 <label for="userCity">Cidade</label>
+                 <label for="userCity">Cidade:</label>
                  <input type="text" name="userCity" required>
 
                  <br>
@@ -102,11 +102,46 @@
                     <option value="sao-paulo">São Paulo</option>
                     <option value="sergipe">Sergipe</option>
                     <option value="tocantins">Tocantins</option>
-                 </select>
-                    
-
-
+                 </select>                   
              </fieldset>
+
+             <!-- SESSAO HÁBITOS -->
+              <fieldset>
+                <legend>HÁBITOS</legend>
+
+                <p>Redes Sociais:</p>
+                <input type="checkbox" id="instagram" name="social" value="instagram">
+                <label for="instagram">Instagram</label>
+                <br>
+                <input type="checkbox" id="facebook" name="social" value="facebook">
+                <label for="facebook">Facebook</label>
+                <br>
+                <input type="checkbox" id="linkedin" name="social" value="linkedin">
+                <label for="linkedin">LinkedIn</label>
+                <br>
+                <input type="checkbox" id="twitter" name="social" value="twitter">
+                <label for="twitter">Twitter</label>
+                <br>
+                <!-- ESTILO MUSICAL -->
+                <label for="musicStyle">Estilo Musical:</label>
+                <input list="styleTypes" id="musicStyle" name="userMusicStyle" type="text">
+                <datalist id="styleTypes">
+                    <option value="Pop">
+                    <option value="Rock">
+                    <option value="Samba">
+                    <option value="Hip-Hop">
+                    <option value="Musica Eletrnica">
+                    <option value="Jazz">
+                    <option value="Reggae">
+                    <option value="Blues">
+                    <option value="Musica Classica">
+                    <option value="Sertanejo">
+                </datalist>
+                <br>
+                <!-- COR FAVORITA -->
+                 <label for="favoriteColor">Cor Favorita:</label>
+                 <input type="color" name="userFavoriteCalor" id="favoriteColor">
+              </fieldset>
 
            
 
