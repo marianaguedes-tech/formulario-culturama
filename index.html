@@ -19,19 +19,29 @@
                 <legend>DADOS PESSOAIS</legend>
             <label for="userName">Nome Completo:</label>
             <input type="text" name="userName" required>
+
             <br>
+
             <label for="userAge">Idade:</label>
             <input type="number" name="userAge" min="12" max="100" required>
+
             <br>
+
             <label for="birthDate">Data de Nascimento</label>
             <input type="date" name="birthDate">
+
             <br>
+
             <label for="userEmail">Email:</label>
             <input type="email" name="userEmail" placeholder="nome@email.com" required>
+
             <br>
+
             <label for="userPhoneNumber">Telefone:</label>
             <input type="tel" name="userPhoneNumber" pattern="[0-9]{11}" placeholder="00000000000">
+
             <br>
+
             <label for="userImage">Upload de foto</label>
             <input type="file" accept="image/*" name="userImage">
             </fieldset>
@@ -121,7 +131,9 @@
                 <br>
                 <input type="checkbox" id="twitter" name="social" value="twitter">
                 <label for="twitter">Twitter</label>
+
                 <br>
+
                 <!-- ESTILO MUSICAL -->
                 <label for="musicStyle">Estilo Musical:</label>
                 <input list="styleTypes" id="musicStyle" name="userMusicStyle" type="text">
@@ -137,11 +149,38 @@
                     <option value="Musica Classica">
                     <option value="Sertanejo">
                 </datalist>
+
                 <br>
+
                 <!-- COR FAVORITA -->
                  <label for="favoriteColor">Cor Favorita:</label>
                  <input type="color" name="userFavoriteCalor" id="favoriteColor">
               </fieldset>
+
+              <!-- SESSAO OPINIÃO -->
+               <fieldset>
+                <legend>OPINIÃO</legend>
+
+                <!-- ESCALA DE SATISFAÇÃO -->
+                 <p>Como você avalia sua experiência como usuário?</p>
+                <input type="radio" id="otima" name="userServiceOpinion" value="otima">
+                <label for="otima">Ótima</label>
+
+                <input type="radio" id="boa" name="userServiceOpinion" value="boa">
+                <label for="boa">Boa</label>
+
+                <input type="radio" id="regular" name="userServiceOpinion" value="regular">
+                <label for="regular">Regular</label>
+
+                <input type="radio" id="ruim" name="userServiceOpinion" value="ruim">
+                <label for="ruim">Ruim</label>
+
+                <br>
+
+                <!-- COMENTÁRIO -->
+                 <p>Escreva a sua opinião:</p>
+                <textarea name="comment" id="comment" cols="30" rows="10" placeholder="Compartilhe sua opinião, sugestões ou críticas..."></textarea>          
+                </fieldset>
 
            
 
