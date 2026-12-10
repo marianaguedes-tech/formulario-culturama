@@ -1,33 +1,47 @@
-# Pesquisa de Opinião — Culturama
+# 🎭 Pesquisa de Opinião – Culturama
 
-Projeto desenvolvido para a criação de um formulário de pesquisa de opinião da Culturama, com o objetivo de coletar informações pessoais, preferências, hábitos e avaliações dos usuários por meio de uma interface organizada e intuitiva.
+Projeto de desenvolvimento de um formulário de pesquisa de opinião inspirado na plataforma Culturama.
 
-## 📌 Sobre o projeto
-
-O projeto consiste em um formulário interativo desenvolvido com HTML5 e CSS3, explorando diferentes tipos de campos de entrada, organização semântica e recursos nativos de validação.
-
-Também conta com uma página de confirmação exibida após o envio do formulário.
+O objetivo é desenvolver uma interface organizada, intuitiva e acessível para coletar informações pessoais, hábitos e opiniões dos usuários, utilizando os fundamentos do HTML5 e CSS3.
 
 ## 🚀 Funcionalidades
 
 - Coleta de dados pessoais.
+- Campos para nome, idade, data de nascimento, e-mail e telefone.
+- Upload de imagem.
 - Seleção de gênero e estado civil.
-- Informações de localização.
+- Informações de localização (cidade e estado).
 - Seleção de redes sociais.
-- Preferências musicais com sugestões de preenchimento.
+- Campo de preferência musical com sugestões.
 - Seleção de cor favorita.
 - Avaliação da experiência do usuário.
 - Campo para comentários e sugestões.
-- Consentimento para participação na pesquisa.
+- Confirmação de participação na pesquisa.
+- Opção para receber os resultados por e-mail.
+- Validação nativa dos campos obrigatórios.
 - Página de confirmação de envio.
-- Validação básica de campos obrigatórios.
 
 ## 🛠️ Tecnologias utilizadas
 
 - HTML5
 - CSS3
 
-## 📂 Estrutura do projeto
+## 📚 Conceitos aplicados
+
+Durante o desenvolvimento, foram praticados conceitos importantes de desenvolvimento Front-end:
+
+- Estrutura semântica do HTML.
+- Construção e organização de formulários.
+- Utilização de diferentes tipos de campos (`input`).
+- Associação entre `label` e campos por meio de `for` e `id`.
+- Agrupamento de informações com `fieldset` e `legend`.
+- Utilização de `select`, `textarea` e `datalist`.
+- Validação de formulários com atributos HTML.
+- Acessibilidade com atributos ARIA.
+- Estilização com CSS.
+- Organização de arquivos e diretórios.
+
+## 📁 Estrutura do projeto
 
 ```text
 pesquisa-culturama/
@@ -44,14 +58,10 @@ pesquisa-culturama/
 └── culturama-favico.png
 ```
 
-## 🎯 Aprendizados
+## 🎯 Objetivo de aprendizagem
 
-Durante o desenvolvimento, foram praticados conceitos fundamentais de desenvolvimento front-end:
+Consolidar os conhecimentos fundamentais de HTML5 e CSS3 por meio da construção de um formulário completo, aplicando boas práticas de estruturação, organização, validação e acessibilidade.
 
-- Estruturação de páginas com HTML semântico.
-- Utilização de formulários e diferentes tipos de inputs.
-- Agrupamento de campos com `fieldset` e `legend`.
-- Utilização de atributos de validação HTML.
-- Estilização de componentes com CSS.
-- Aplicação de seletores e pseudo-classes.
-- Navegação entre páginas HTML.
+---
+
+*Projeto desenvolvido para fins educacionais e de evolução prática em desenvolvimento Front-end.*
