@@ -55,12 +55,13 @@
 
                     <label for="userPhoneNumber">Telefone:</label>
                     <input type="tel" name="userPhoneNumber" pattern="[0-9]{11}" placeholder="00000000000" aria-describedby="phoneHelp">
-                    <small id="phoneHelp">Informe seu telefone com DDD, contendo 11 dígitos (apenas números).</small>
+                    <small id="phoneHelp" class="sr-only">Informe seu telefone com DDD, contendo 11 dígitos (apenas números).</small>
 
                     <br>
 
                     <label for="userImage">Upload de foto</label>
-                    <input type="file" accept="image/*" name="userImage">
+                    <input type="file" accept="image/*" name="userImage" aria-describedby="imageHelp">
+                    <small id="imageHelp" class="sr-only">Adicione uma foto no formato JPG, PNG ou JPEG. Tamanho máximo recomendado: 5 MB.</small>
                 </fieldset>
             
                 <!-- SESSAO PERFIL -->

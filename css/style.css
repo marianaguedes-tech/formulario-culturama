@@ -55,15 +55,6 @@ label {
     margin-bottom: 5px;
 }
 
-input[type="tel"] {
-    margin-bottom: 0;
-}
-
-small {
-    margin-bottom: 20px;
-    display: inline-block;
-}
-
 p {
     margin-bottom: 15px;
     font-weight: bold;
@@ -119,4 +110,17 @@ button[type="submit"]:hover{
 button[type="reset"]:hover{
     background-color: #F4F1EA;
     color: #6C7266;
+}
+
+/* TEXTO VISÍVEL APENAS PARA LEITORES DE TELA */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
 }
