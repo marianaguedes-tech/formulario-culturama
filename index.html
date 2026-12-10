@@ -20,202 +20,204 @@
 </head>
 
 <body>
-    <header>
-        <!-- LOGO -->
-        <img src="img/logo-culturama.png" alt="logo culturma">
-        <h1>Pesquisa Online</h1>
-    </header>
+    <main>
+        <header>
+            <!-- LOGO -->
+            <img src="img/logo-culturama.png" alt="logo culturma">
+            <h1>Pesquisa Online</h1>
+        </header>
 
-    <section>
-        <form action="" method="get">
+        <section>
+            <form action="" method="get">
 
-            <!-- DADOS PESSOAIS -->
-            <fieldset>
-                <legend>DADOS PESSOAIS</legend>
-            <label for="userName">Nome Completo:</label>
-            <input type="text" name="userName" required>
-
-            <br>
-
-            <label for="userAge">Idade:</label>
-            <input type="number" name="userAge" min="12" max="100" required>
-
-            <br>
-
-            <label for="birthDate">Data de Nascimento</label>
-            <input type="date" name="birthDate">
-
-            <br>
-
-            <label for="userEmail">Email:</label>
-            <input type="email" name="userEmail" placeholder="nome@email.com" required>
-
-            <br>
-
-            <label for="userPhoneNumber">Telefone:</label>
-            <input type="tel" name="userPhoneNumber" pattern="[0-9]{11}" placeholder="00000000000">
-
-            <br>
-
-            <label for="userImage">Upload de foto</label>
-            <input type="file" accept="image/*" name="userImage">
-            </fieldset>
-           
-            <!-- SESSAO PERFIL -->
-             <fieldset>
-                <legend>PERFIL</legend>
-
-            <!-- GÊNERO -->
-                <p>Gênero:</p>
-                <input type="radio" id="feminino" name="userGender" value="Feminino">
-                <label for="feminino">Feminino</label>
-                
-                <input type="radio" id="masculino" name="userGender" value="Masculino">
-                <label for="masculino">Masculino</label>
-
-                <input type="radio" id="notInformed" name="userGender" value="NotInformed">
-                <label for="notInformed">Prefiro não informar</label>
-
-                <br>
-
-                  <!-- ESTADO CIVIL -->
-               <label for="maritalStatus"> Estado civil:</label>
-                <select name="maritalStatus" id="">
-                    <option value="NotInformed">Selecione...</option>
-                    <option value="solteiro(a)">Solteiro(a)</option>
-                    <option value="casado(a)">Casado(a)</option>
-                    <option value="divorciado(a)">Divorciado(a)</option>
-                    <option value="viúvo(a)">Viúvo(a)</option>
-                </select>
-
-                <br>
-
-                <!-- CIDADE -->
-                 <label for="userCity">Cidade:</label>
-                 <input type="text" name="userCity" required>
-
-                 <br>
-
-                <!-- ESTADO REGIONAL -->
-                 <label for="userState">Estado:</label>
-                 <select name="userState" id="" required>
-                    <option value="NotInformed">Selecione...</option>
-                    <option value="acre">Acre</option>
-                    <option value="alagoas">Alagoas</option>
-                    <option value="amapa">Amapá</option>
-                    <option value="amazonas">Amazonas</option>
-                    <option value="bahia">Bahia</option>
-                    <option value="ceara">Ceará</option>
-                    <option value="distrito-federal">Distrito Federal</option>
-                    <option value="espirito-santo">Espirito Santo</option>
-                    <option value="goias">Goiás</option>
-                    <option value="maranhao">Maranhão</option>
-                    <option value="mato-grosso-do-sul">Mato Grosso do Sul</option>
-                    <option value="mato-grosso">Mato Grosso</option>
-                    <option value="minas-gerais">Minas Gerais</option>
-                    <option value="para">Pará</option>
-                    <option value="paraiba">Paraíba</option>
-                    <option value="parana">Paraná</option>
-                    <option value="pernambuco">Pernambuco</option>
-                    <option value="piaui">Piauí</option>
-                    <option value="rio-de-janeiro">Rio de Janeiro</option>
-                    <option value="rio-grande-do-norte">Rio Grande do Norte</option>
-                    <option value="rio-grande-do-sul">Rio Grande do Sul</option>
-                    <option value="rondonia">Rondônia</option>
-                    <option value="roraima">Roraima</option>
-                    <option value="santa-catarina">Santa Catarina</option>
-                    <option value="sao-paulo">São Paulo</option>
-                    <option value="sergipe">Sergipe</option>
-                    <option value="tocantins">Tocantins</option>
-                 </select>                   
-             </fieldset>
-
-             <!-- SESSAO HÁBITOS -->
-              <fieldset>
-                <legend>HÁBITOS</legend>
-
-                <p>Redes Sociais:</p>
-                <input type="checkbox" id="instagram" name="social" value="instagram">
-                <label for="instagram">Instagram</label>
-                <br>
-                <input type="checkbox" id="facebook" name="social" value="facebook">
-                <label for="facebook">Facebook</label>
-                <br>
-                <input type="checkbox" id="linkedin" name="social" value="linkedin">
-                <label for="linkedin">LinkedIn</label>
-                <br>
-                <input type="checkbox" id="twitter" name="social" value="twitter">
-                <label for="twitter">Twitter</label>
-
-                <br>
-
-                <!-- ESTILO MUSICAL -->
-                <label for="musicStyle">Estilo Musical:</label>
-                <input list="styleTypes" id="musicStyle" name="userMusicStyle" type="text">
-                <datalist id="styleTypes">
-                    <option value="Pop">
-                    <option value="Rock">
-                    <option value="Samba">
-                    <option value="Hip-Hop">
-                    <option value="Musica Eletrnica">
-                    <option value="Jazz">
-                    <option value="Reggae">
-                    <option value="Blues">
-                    <option value="Musica Classica">
-                    <option value="Sertanejo">
-                </datalist>
-
-                <br>
-
-                <!-- COR FAVORITA -->
-                 <label for="favoriteColor">Cor Favorita:</label>
-                 <input type="color" name="userFavoriteCalor" id="favoriteColor">
-              </fieldset>
-
-              <!-- SESSAO OPINIÃO -->
-               <fieldset>
-                <legend>OPINIÃO</legend>
-
-                <!-- ESCALA DE SATISFAÇÃO -->
-                 <p>Como você avalia sua experiência como usuário?</p>
-                <input type="radio" id="otima" name="userServiceOpinion" value="otima">
-                <label for="otima">Ótima</label>
-
-                <input type="radio" id="boa" name="userServiceOpinion" value="boa">
-                <label for="boa">Boa</label>
-
-                <input type="radio" id="regular" name="userServiceOpinion" value="regular">
-                <label for="regular">Regular</label>
-
-                <input type="radio" id="ruim" name="userServiceOpinion" value="ruim">
-                <label for="ruim">Ruim</label>
-
-                <br>
-
-                <!-- COMENTÁRIO -->
-                 <p>Escreva a sua opinião:</p>
-                <textarea name="comment" id="comment" cols="30" rows="10" placeholder="Compartilhe sua opinião, sugestões ou críticas..."></textarea>          
-                </fieldset>
-
-                <!-- SESSAO CONSENTIMENTO E RESULTADO -->
+                <!-- DADOS PESSOAIS -->
                 <fieldset>
-                    <legend>CONFIRMAÇÕES</legend>
+                    <legend>DADOS PESSOAIS</legend>
+                <label for="userName">Nome Completo:</label>
+                <input type="text" name="userName" required>
 
-                   <input type="checkbox" name="userLgpd" id="userLgpdTerm" value="accepted" required>
-                   <label for="userLgpdTerm">Eu aceito participar da pesquisa</label>
-                   
-                   <br>
+                <br>
 
-                   <input type="checkbox" name="userGetResult" id="getResult" value="accepted">
-                   <label for="getResult">Desejo receber o resultado por email</label>
+                <label for="userAge">Idade:</label>
+                <input type="number" name="userAge" min="12" max="100" required>
 
+                <br>
+
+                <label for="birthDate">Data de Nascimento</label>
+                <input type="date" name="birthDate">
+
+                <br>
+
+                <label for="userEmail">Email:</label>
+                <input type="email" name="userEmail" placeholder="nome@email.com" required>
+
+                <br>
+
+                <label for="userPhoneNumber">Telefone:</label>
+                <input type="tel" name="userPhoneNumber" pattern="[0-9]{11}" placeholder="00000000000">
+
+                <br>
+
+                <label for="userImage">Upload de foto</label>
+                <input type="file" accept="image/*" name="userImage">
+                </fieldset>
+            
+                <!-- SESSAO PERFIL -->
+                <fieldset>
+                    <legend>PERFIL</legend>
+
+                <!-- GÊNERO -->
+                    <p>Gênero:</p>
+                    <input type="radio" id="feminino" name="userGender" value="Feminino">
+                    <label for="feminino">Feminino</label>
+                    
+                    <input type="radio" id="masculino" name="userGender" value="Masculino">
+                    <label for="masculino">Masculino</label>
+
+                    <input type="radio" id="notInformed" name="userGender" value="NotInformed">
+                    <label for="notInformed">Prefiro não informar</label>
+
+                    <br>
+
+                    <!-- ESTADO CIVIL -->
+                <label for="maritalStatus"> Estado civil:</label>
+                    <select name="maritalStatus" id="">
+                        <option value="NotInformed">Selecione...</option>
+                        <option value="solteiro(a)">Solteiro(a)</option>
+                        <option value="casado(a)">Casado(a)</option>
+                        <option value="divorciado(a)">Divorciado(a)</option>
+                        <option value="viúvo(a)">Viúvo(a)</option>
+                    </select>
+
+                    <br>
+
+                    <!-- CIDADE -->
+                    <label for="userCity">Cidade:</label>
+                    <input type="text" name="userCity" required>
+
+                    <br>
+
+                    <!-- ESTADO REGIONAL -->
+                    <label for="userState">Estado:</label>
+                    <select name="userState" id="" required>
+                        <option value="NotInformed">Selecione...</option>
+                        <option value="acre">Acre</option>
+                        <option value="alagoas">Alagoas</option>
+                        <option value="amapa">Amapá</option>
+                        <option value="amazonas">Amazonas</option>
+                        <option value="bahia">Bahia</option>
+                        <option value="ceara">Ceará</option>
+                        <option value="distrito-federal">Distrito Federal</option>
+                        <option value="espirito-santo">Espirito Santo</option>
+                        <option value="goias">Goiás</option>
+                        <option value="maranhao">Maranhão</option>
+                        <option value="mato-grosso-do-sul">Mato Grosso do Sul</option>
+                        <option value="mato-grosso">Mato Grosso</option>
+                        <option value="minas-gerais">Minas Gerais</option>
+                        <option value="para">Pará</option>
+                        <option value="paraiba">Paraíba</option>
+                        <option value="parana">Paraná</option>
+                        <option value="pernambuco">Pernambuco</option>
+                        <option value="piaui">Piauí</option>
+                        <option value="rio-de-janeiro">Rio de Janeiro</option>
+                        <option value="rio-grande-do-norte">Rio Grande do Norte</option>
+                        <option value="rio-grande-do-sul">Rio Grande do Sul</option>
+                        <option value="rondonia">Rondônia</option>
+                        <option value="roraima">Roraima</option>
+                        <option value="santa-catarina">Santa Catarina</option>
+                        <option value="sao-paulo">São Paulo</option>
+                        <option value="sergipe">Sergipe</option>
+                        <option value="tocantins">Tocantins</option>
+                    </select>                   
                 </fieldset>
 
+                <!-- SESSAO HÁBITOS -->
+                <fieldset>
+                    <legend>HÁBITOS</legend>
 
-            <button type="submit">Enviar</button>
-            <button type="reset">Limpar</button>
-        </form>
-    </section>
+                    <p>Redes Sociais:</p>
+                    <input type="checkbox" id="instagram" name="social" value="instagram">
+                    <label for="instagram">Instagram</label>
+                    <br>
+                    <input type="checkbox" id="facebook" name="social" value="facebook">
+                    <label for="facebook">Facebook</label>
+                    <br>
+                    <input type="checkbox" id="linkedin" name="social" value="linkedin">
+                    <label for="linkedin">LinkedIn</label>
+                    <br>
+                    <input type="checkbox" id="twitter" name="social" value="twitter">
+                    <label for="twitter">Twitter</label>
+
+                    <br>
+
+                    <!-- ESTILO MUSICAL -->
+                    <label for="musicStyle">Estilo Musical:</label>
+                    <input list="styleTypes" id="musicStyle" name="userMusicStyle" type="text">
+                    <datalist id="styleTypes">
+                        <option value="Pop">
+                        <option value="Rock">
+                        <option value="Samba">
+                        <option value="Hip-Hop">
+                        <option value="Musica Eletrnica">
+                        <option value="Jazz">
+                        <option value="Reggae">
+                        <option value="Blues">
+                        <option value="Musica Classica">
+                        <option value="Sertanejo">
+                    </datalist>
+
+                    <br>
+
+                    <!-- COR FAVORITA -->
+                    <label for="favoriteColor">Cor Favorita:</label>
+                    <input type="color" name="userFavoriteCalor" id="favoriteColor">
+                </fieldset>
+
+                <!-- SESSAO OPINIÃO -->
+                <fieldset>
+                    <legend>OPINIÃO</legend>
+
+                    <!-- ESCALA DE SATISFAÇÃO -->
+                    <p>Como você avalia sua experiência como usuário?</p>
+                    <input type="radio" id="otima" name="userServiceOpinion" value="otima">
+                    <label for="otima">Ótima</label>
+
+                    <input type="radio" id="boa" name="userServiceOpinion" value="boa">
+                    <label for="boa">Boa</label>
+
+                    <input type="radio" id="regular" name="userServiceOpinion" value="regular">
+                    <label for="regular">Regular</label>
+
+                    <input type="radio" id="ruim" name="userServiceOpinion" value="ruim">
+                    <label for="ruim">Ruim</label>
+
+                    <br>
+
+                    <!-- COMENTÁRIO -->
+                    <p>Escreva a sua opinião:</p>
+                    <textarea name="comment" id="comment" cols="100" rows="10" placeholder="Compartilhe sua opinião, sugestões ou críticas..."></textarea>          
+                    </fieldset>
+
+                    <!-- SESSAO CONSENTIMENTO E RESULTADO -->
+                    <fieldset>
+                        <legend>CONFIRMAÇÕES</legend>
+
+                    <input type="checkbox" name="userLgpd" id="userLgpdTerm" value="accepted" required>
+                    <label for="userLgpdTerm">Eu aceito participar da pesquisa</label>
+                    
+                    <br>
+
+                    <input type="checkbox" name="userGetResult" id="getResult" value="accepted">
+                    <label for="getResult">Desejo receber o resultado por email</label>
+
+                    </fieldset>
+
+
+                <button type="submit">Enviar</button>
+                <button type="reset">Limpar</button>
+            </form>
+        </section>
+    </main>
 
     
 
