@@ -34,6 +34,7 @@ form{
     background-color: #ffffff;
     padding: 15px;
     border-radius: 10px;
+    margin-bottom: 100px;
 }
 
 fieldset {
@@ -54,6 +55,11 @@ label {
     margin-bottom: 5px;
 }
 
+p {
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
 input, select, textarea {
     width: 100%;
     padding: 10px;
@@ -70,4 +76,34 @@ input[type="radio"], input[type="checkbox"] {
 input[type="color"] {
     width: 40px;
     padding: 0 5px;
+}
+
+/* ADICIONANDO VALIDAÇÃO VISUAL AO FORMULÁRIO */
+input[type="text"], input[type="number"], input[type="email"]:invalid {
+    border-color: red;
+}
+
+input[type="text"], input[type="number"], input[type="email"]:valid {
+    border-color: green;
+}
+
+/* MELHORANDO O VISUAL DOS BOTÕES */
+button {
+    width: 100px;
+    height: 30px;
+    margin-right: 10px;
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover{
+    background-color: #6C7266;
+    color: #ffffff;
+}
+
+button[type="reset"]:hover{
+    background-color: #F4F1EA;
+    color: #6C7266;
 }
