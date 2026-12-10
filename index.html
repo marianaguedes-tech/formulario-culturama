@@ -23,7 +23,7 @@
     <main>
         <header>
             <!-- LOGO -->
-            <img src="img/logo-culturama.png" alt="logo culturma">
+            <img src="img/logo-culturama.png" alt="logo culturama">
             <h1>Pesquisa de Opinião</h1>
         </header>
 
@@ -34,33 +34,33 @@
                 <fieldset>
                     <legend>DADOS PESSOAIS</legend>
                     <label for="userName">Nome Completo:</label>
-                    <input type="text" name="userName" required>
+                    <input id="userName" type="text" name="userName" required>
 
                     <br>
 
                     <label for="userAge">Idade:</label>
-                    <input type="number" name="userAge" min="12" max="100" required>
+                    <input id="userAge" type="number" name="userAge" min="12" max="100" required>
 
                     <br>
 
                     <label for="birthDate">Data de Nascimento</label>
-                    <input type="date" name="birthDate">
+                    <input id="birthDate" type="date" name="birthDate">
 
                     <br>
 
                     <label for="userEmail">Email:</label>
-                    <input type="email" name="userEmail" placeholder="nome@email.com" required>
+                    <input id="userEmail" type="email" name="userEmail" placeholder="nome@email.com" required>
 
                     <br>
 
                     <label for="userPhoneNumber">Telefone:</label>
-                    <input type="tel" name="userPhoneNumber" pattern="[0-9]{11}" placeholder="00000000000" aria-describedby="phoneHelp">
+                    <input id="userPhoneNumber" type="tel" name="userPhoneNumber" pattern="[0-9]{11}" placeholder="00000000000" aria-describedby="phoneHelp">
                     <small id="phoneHelp" class="sr-only">Informe seu telefone com DDD, contendo 11 dígitos (apenas números).</small>
 
                     <br>
 
                     <label for="userImage">Upload de foto</label>
-                    <input type="file" accept="image/*" name="userImage" aria-describedby="imageHelp">
+                    <input id="userImage" type="file" accept="image/*" name="userImage" aria-describedby="imageHelp">
                     <small id="imageHelp" class="sr-only">Adicione uma foto no formato JPG, PNG ou JPEG. Tamanho máximo recomendado: 5 MB.</small>
                 </fieldset>
             
@@ -83,7 +83,7 @@
 
                     <!-- ESTADO CIVIL -->
                     <label for="maritalStatus"> Estado civil:</label>
-                        <select name="maritalStatus" id="">
+                        <select name="maritalStatus" id="maritalStatus">
                             <option value="NotInformed">Selecione...</option>
                             <option value="solteiro(a)">Solteiro(a)</option>
                             <option value="casado(a)">Casado(a)</option>
@@ -101,7 +101,7 @@
 
                     <!-- ESTADO REGIONAL -->
                     <label for="userState">Estado:</label>
-                    <select name="userState" id="" required>
+                    <select name="userState" id="userState" required>
                         <option value="NotInformed">Selecione...</option>
                         <option value="acre">Acre</option>
                         <option value="alagoas">Alagoas</option>
@@ -179,7 +179,7 @@
 
                     <!-- COR FAVORITA -->
                     <label for="favoriteColor">Cor Favorita:</label>
-                    <input type="color" name="userFavoriteCalor" id="favoriteColor">
+                    <input type="color" name="userFavoriteColor" id="favoriteColor">
                 </fieldset>
 
                 <!-- SESSAO OPINIÃO -->
